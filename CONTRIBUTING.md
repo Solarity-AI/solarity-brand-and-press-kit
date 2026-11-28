@@ -4,7 +4,7 @@ This repository holds Solarity AI's **official, approved public materials**. It 
 
 ## Outside contributors
 
-If you find something wrong, outdated, or broken, [open an issue](https://github.com/Solarity-AI/public-resources/issues/new/choose). We don't accept outside pull requests that change brand or company content.
+If you find something wrong, outdated, or broken, [open an issue](https://github.com/Solarity-AI/solarity-brand-and-press-kit/issues/new/choose). We don't accept outside pull requests that change brand or company content.
 
 ## Team members
 
@@ -41,7 +41,7 @@ Use clear commit messages, such as `Add 512px sun mark export`. Avoid messages l
 ### File rules
 
 - **Names:** use lowercase kebab-case with no spaces. Example: `solarity-sun-mark-512.png`, not `Solarity AI - Logo.png`.
-- **Size:** `scripts/check_docs.py` fails any file over 1 MB. Images a page displays should stay under about 500 KB: show a thumbnail and link to the full-size file, which can be up to 1 MB. Put larger print-resolution masters in a [GitHub Release](https://github.com/Solarity-AI/public-resources/releases), not in the repository.
+- **Size:** `scripts/check_docs.py` fails any file over 1 MB. Images a page displays should stay under about 500 KB: show a thumbnail and link to the full-size file, which can be up to 1 MB. Put larger print-resolution masters in a [GitHub Release](https://github.com/Solarity-AI/solarity-brand-and-press-kit/releases), not in the repository.
 - **Formats:** PNG for logos and icons (transparent), JPEG or WebP for photos, PDF for documents, SVG for vector logos.
 - **Images in pages:** every `<img>` sets both `width` and `height`, or GitHub collapses images in tables on phones and the page shifts while they load.
 - **Links in tables:** write `[name](path)`, not a code-formatted name. GitHub draws code-formatted links on a gray box, which falls below WCAG's 4.5:1 contrast in striped table rows.

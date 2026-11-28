@@ -20,7 +20,7 @@ Notable changes to Solarity AI's public resources.
 - A test that regenerates every derived image from the masters and fails if a committed image differs; CI downloads the pinned fonts first (#174)
 - Quick downloads lists the founder bio, and related pages link to each other: the company one-pager to the apps and SaaS one-pagers, and careers to the company one-pager (#175, #177)
 - Start here links investors and partners to the pitch deck page and candidates to careers, alongside the press downloads (#200)
-- The [brand and press kit 2026.11](https://github.com/Solarity-AI/public-resources/releases/tag/brand-press-kit-2026.11) release, with the Ink and Raised swatches, Ember's corrected color, and the reproducible ZIP (#203)
+- The [brand and press kit 2026.11](https://github.com/Solarity-AI/solarity-brand-and-press-kit/releases/tag/brand-press-kit-2026.11) release, with the Ink and Raised swatches, Ember's corrected color, and the reproducible ZIP (#203)
 
 ### Changed
 
@@ -173,4 +173,4 @@ Notable changes to Solarity AI's public resources.
 - The 6.3 MB founder PNG, replaced by the official 800 × 800 JPEG
 - The hiring PDF, which listed 3 roles and an outdated link
 
-Originals of the removed files are kept in the [`legacy-brand-2026.04`](https://github.com/Solarity-AI/public-resources/releases/tag/legacy-brand-2026.04) release.
+Originals of the removed files are kept in the [`legacy-brand-2026.04`](https://github.com/Solarity-AI/solarity-brand-and-press-kit/releases/tag/legacy-brand-2026.04) release.

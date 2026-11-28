@@ -23,7 +23,7 @@ STAMP = (2026, 1, 1, 0, 0, 0)
 README = """Solarity AI brand and press kit, {version}
 =============================================
 
-Source: https://github.com/Solarity-AI/public-resources (mirrors https://solarityai.com/press/?utm_source=github&utm_medium=public-resources&utm_campaign=press-kit-zip)
+Source: https://github.com/Solarity-AI/solarity-brand-and-press-kit (mirrors https://solarityai.com/press/?utm_source=github&utm_medium=public-resources&utm_campaign=press-kit-zip)
 
 1 line
 Solarity AI builds AI self-improvement apps and the tools that let its small team ship them fast.
@@ -39,7 +39,7 @@ Using the name and images
 
 Logo background: navy glow, #1F225C (center) to #0D1120 (edges).
 Website colors: Night #0F0D0B, Cream #F5F1E8, Stone #C9C0B2, Gold #E9B56A. Fonts: Newsreader (headings), Manrope (body).
-License: see https://github.com/Solarity-AI/public-resources/blob/main/LICENSE.md
+License: see https://github.com/Solarity-AI/solarity-brand-and-press-kit/blob/main/LICENSE.md
 Contact: ata.turhan@solarityai.com
 """
 
