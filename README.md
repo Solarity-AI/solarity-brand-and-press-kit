@@ -6,11 +6,11 @@
 
 Official, approved public materials from **Solarity AI LLC**, for press, partners, investors, and candidates. Inside: brand assets, the press kit, company and product one-pagers, careers information, and links to our public policies.
 
-**Start here:** [Download the press kit ZIP](https://solarityai.com/assets/press/solarity-ai-press-kit.zip) (the 13 press images) · [Brand and press kit](https://github.com/Solarity-AI/public-resources/releases/latest) (every asset here, as a release ZIP) · [Brand assets](brand/) · [Investors and partners](pitch-decks/) · [Careers](careers/) · [Contact the founder](mailto:ata.turhan@solarityai.com)
+**Start here:** [Download the press kit ZIP](https://solarityai.com/assets/press/solarity-ai-press-kit.zip) (the 13 press images) · [Brand and press kit](https://github.com/Solarity-AI/solarity-brand-and-press-kit/releases/latest) (every asset here, as a release ZIP) · [Brand assets](brand/) · [Investors and partners](pitch-decks/) · [Careers](careers/) · [Contact the founder](mailto:ata.turhan@solarityai.com)
 
 > Solarity AI builds AI self-improvement apps and the tools that let its small team ship them fast.
 
-Everything here mirrors **[solarityai.com](https://solarityai.com/?utm_source=github&utm_medium=public-resources&utm_campaign=readme)**, the source of truth. If this repository and the website ever disagree, the website wins. Please [open an issue](https://github.com/Solarity-AI/public-resources/issues/new/choose) so we can fix it.
+Everything here mirrors **[solarityai.com](https://solarityai.com/?utm_source=github&utm_medium=public-resources&utm_campaign=readme)**, the source of truth. If this repository and the website ever disagree, the website wins. Please [open an issue](https://github.com/Solarity-AI/solarity-brand-and-press-kit/issues/new/choose) so we can fix it.
 
 ## Quick downloads
 
@@ -25,8 +25,8 @@ Everything here mirrors **[solarityai.com](https://solarityai.com/?utm_source=gi
 | Product screens | JPEG | [Browse product screens](press-kit/images/screens/) |
 | Brand guidelines | Read before using the mark | [Read the brand rules](brand/brand-guidelines/) |
 | Press kit ZIP | ZIP, 3.1 MB: the 13 press images | [Download press kit ZIP](https://solarityai.com/assets/press/solarity-ai-press-kit.zip) |
-| Logo pack | ZIP: the sun mark and the sun mark on navy, every size | [Download logo pack](https://github.com/Solarity-AI/public-resources/releases/latest/download/solarity-ai-logo-pack.zip) |
-| Brand and press kit | ZIP: the press images plus logo exports, banners, colors, and type | [Get it from the latest release](https://github.com/Solarity-AI/public-resources/releases/latest) |
+| Logo pack | ZIP: the sun mark and the sun mark on navy, every size | [Download logo pack](https://github.com/Solarity-AI/solarity-brand-and-press-kit/releases/latest/download/solarity-ai-logo-pack.zip) |
+| Brand and press kit | ZIP: the press images plus logo exports, banners, colors, and type | [Get it from the latest release](https://github.com/Solarity-AI/solarity-brand-and-press-kit/releases/latest) |
 
 Logo variants, from left: the sun mark on a transparent background, and the sun mark on navy. More sizes in [brand/logos/](brand/logos/).
 

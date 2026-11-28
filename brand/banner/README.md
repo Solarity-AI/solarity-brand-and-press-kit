@@ -13,7 +13,7 @@ Wide banners in the [solarityai.com](https://solarityai.com/?utm_source=github&u
 
 The tagline, *Building for human potential.*, is the headline on the solarityai.com home page.
 
-The previous navy "SOLARITY / ALWAYS BETTER" banner and logo have been retired. Don't use them. They are kept only in the [`legacy-brand-2026.04`](https://github.com/Solarity-AI/public-resources/releases/tag/legacy-brand-2026.04) release for reference.
+The previous navy "SOLARITY / ALWAYS BETTER" banner and logo have been retired. Don't use them. They are kept only in the [`legacy-brand-2026.04`](https://github.com/Solarity-AI/solarity-brand-and-press-kit/releases/tag/legacy-brand-2026.04) release for reference.
 
 ---
 
