@@ -2,7 +2,7 @@
   <a href="https://solarityai.com/?utm_source=github&utm_medium=public-resources&utm_campaign=readme"><img src="brand/banner/solarity-ai-banner-1280x640.png" alt="Solarity AI: Building for human potential. Visit solarityai.com" width="720" height="360"></a>
 </p>
 
-# Solarity AI public resources
+# Solarity Brand and Press Kit
 
 Official, approved public materials from **Solarity AI LLC**, for press, partners, investors, and candidates. Inside: brand assets, the press kit, company and product one-pagers, careers information, and links to our public policies.
 
