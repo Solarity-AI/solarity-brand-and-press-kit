@@ -1,3 +1,5 @@
+# SPDX-FileCopyrightText: 2026 Solarity AI LLC <https://solarityai.com>
+# SPDX-License-Identifier: LicenseRef-Solarity-AI-Proprietary
 """Checks the rules in CONTRIBUTING.md that a linter can't: links and anchors, file names, sizes, READMEs that list
 their files, image links, and attribution tags on website links.
 

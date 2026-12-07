@@ -1,3 +1,5 @@
+# SPDX-FileCopyrightText: 2026 Solarity AI LLC <https://solarityai.com>
+# SPDX-License-Identifier: LicenseRef-Solarity-AI-Proprietary
 """Tests for scripts/generate_assets.py. Run: python -m unittest discover -s tests"""
 import contextlib
 import glob
@@ -172,6 +174,22 @@ class GeneratedImagesTest(unittest.TestCase):
             with Image.open(os.path.join(images, "thumbs", "ata-turhan-founder-400.jpg")) as im:
                 self.assertEqual(im.size, (400, 400))
 
+
+    def test_social_preview_is_1280_by_640_on_logo_navy(self):
+        # #222: GitHub's social preview size, on the logo navy like the banners, never the website black
+        g = assets_module()
+        fonts = os.path.join(ROOT, ".cache", "fonts")
+        if not all(os.path.exists(os.path.join(fonts, name)) for name in g.FONTS):
+            self.skipTest("fonts not downloaded yet: run python scripts/generate_assets.py once")
+        with tempfile.TemporaryDirectory() as d:
+            shutil.copytree(fonts, os.path.join(d, ".cache", "fonts"))
+            with inside(d), contextlib.redirect_stdout(io.StringIO()):
+                g.social_preview(Image.new("RGBA", (64, 64)))
+            with Image.open(os.path.join(d, "docs/assets/social-preview.png")) as im:
+                size, mode, corner = im.size, im.mode, im.getpixel((0, 0))
+            self.assertEqual((size, mode), ((1280, 640), "RGB"))
+            r, gr, b = corner
+            self.assertTrue(b > r + 15 and b > gr + 15 and max(corner) < 64, f"corner {corner} isn't dark navy")
 
 MASTERS = ["brand/logos/solarity-sun-mark.png", "press-kit/images/ata-turhan-founder.jpg",
            "press-kit/images/app-icons/*-icon.png", "press-kit/images/screens/*.jpg"]

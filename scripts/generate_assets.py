@@ -1,3 +1,5 @@
+# SPDX-FileCopyrightText: 2026 Solarity AI LLC <https://solarityai.com>
+# SPDX-License-Identifier: LicenseRef-Solarity-AI-Proprietary
 """Regenerate every derived image from the masters.
 
 Run: python scripts/generate_assets.py   (from any folder; paths are relative to the repository root)
@@ -142,6 +144,20 @@ def banner(mark, W, H):
     save(img.convert("RGB"), f"brand/banner/solarity-ai-banner-{W}x{H}.png")
 
 
+def social_preview(mark, W=1280, H=640):
+    """GitHub's social preview for this repository (#222): the sun mark, the product name and "by Solarity AI"."""
+    img = navy(W, H, W * 0.42, H / 2, W * 0.95, H * 1.2).convert("RGBA")
+    ms = int(H * 0.5)
+    mm = mark.resize((ms, round(mark.height * ms / mark.width)), Image.LANCZOS)
+    img.alpha_composite(mm, (int(W * 0.22) - mm.width // 2, H // 2 - mm.height // 2))
+    d = ImageDraw.Draw(img)
+    x = int(W * 0.42)
+    d.text((x, int(H * 0.30)), "Solarity Brand", font=font("Newsreader.ttf", int(H * 0.13), 500), fill=CREAM)
+    d.text((x, int(H * 0.45)), "and Press Kit", font=font("Newsreader.ttf", int(H * 0.13), 500), fill=CREAM)
+    d.text((x, int(H * 0.66)), "by Solarity AI", font=font("Manrope.ttf", int(H * 0.058), 600), fill=GOLD)
+    save(img.convert("RGB"), "docs/assets/social-preview.png")
+
+
 def specimen():
     W, H = 1280, 600
     im = Image.new("RGB", (W, H), NIGHT)
@@ -195,6 +211,7 @@ if __name__ == "__main__":
     logos(mark)
     banner(mark, 1280, 640)
     banner(mark, 1500, 500)
+    social_preview(mark)
     specimen()
     swatches()
     thumbnails()

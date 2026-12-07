@@ -1,3 +1,5 @@
+# SPDX-FileCopyrightText: 2026 Solarity AI LLC <https://solarityai.com>
+# SPDX-License-Identifier: LicenseRef-Solarity-AI-Proprietary
 """Tests for scripts/build_press_kit.py. Run: python -m unittest discover -s tests"""
 import hashlib
 import os
