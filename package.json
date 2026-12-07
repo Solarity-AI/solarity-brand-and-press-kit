@@ -1,6 +1,8 @@
 {
   "name": "solarity-ai-public-resources",
   "private": true,
+  "author": "Solarity AI LLC (https://solarityai.com)",
+  "homepage": "https://solarityai.com",
   "description": "Markdown lint for scripts/check.py. Install with npm ci; Dependabot keeps it current.",
   "engines": {
     "node": ">=22"

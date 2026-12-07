@@ -1,3 +1,6 @@
+<p align="center"><a href="https://solarityai.com/?utm_source=github&utm_medium=public-resources&utm_campaign=readme"><img src="brand/logos/solarity-sun-mark-192.png" alt="Solarity AI" width="44" height="44"></a></p>
+<p align="center"><b>by <a href="https://solarityai.com/?utm_source=github&utm_medium=public-resources&utm_campaign=readme">Solarity AI</a>™</b> · Always Better.</p>
+
 <p align="center">
   <a href="https://solarityai.com/?utm_source=github&utm_medium=public-resources&utm_campaign=readme"><img src="brand/banner/solarity-ai-banner-1280x640.png" alt="Solarity AI: Building for human potential. Visit solarityai.com" width="720" height="360"></a>
 </p>
@@ -77,3 +80,8 @@ Logo variants, from left: the sun mark on a transparent background, and the sun 
 Press, partners, and program organizers may use the materials in `brand/` and `press-kit/` to write about Solarity AI, as long as they follow the [brand rules](brand/brand-guidelines/). Everything else is © Solarity AI LLC, all rights reserved. See [LICENSE.md](LICENSE.md).
 
 See what changed recently in the [changelog](CHANGELOG.md). Want to propose a change? Read [CONTRIBUTING.md](CONTRIBUTING.md). All changes go through a pull request that must pass the automated checks, and only the founder can merge it.
+
+---
+
+Made by [Solarity AI](https://solarityai.com/?utm_source=github&utm_medium=public-resources&utm_campaign=readme) · Always Better.
+© 2026 Solarity AI LLC. Solarity AI™ and the Solarity AI logo are trademarks of Solarity AI LLC. Press and brand materials may be used as described in [LICENSE.md](LICENSE.md); everything else is all rights reserved. See [TRADEMARKS.md](TRADEMARKS.md).

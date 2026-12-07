@@ -1,3 +1,5 @@
+# SPDX-FileCopyrightText: 2026 Solarity AI LLC <https://solarityai.com>
+# SPDX-License-Identifier: LicenseRef-Solarity-AI-Proprietary
 """Brand and content rules from CLAUDE.md that are easy to regress. Run: python -m unittest discover -s tests"""
 import os
 import re
@@ -123,7 +125,9 @@ class SourceOfTruthTest(unittest.TestCase):
     def test_website_links_outside_the_readmes_carry_campaign_tags(self):
         # #180: check_docs.py covers READMEs; the issue chooser and the ZIP's README.txt link to solarityai.com too
         for rel in (".github/ISSUE_TEMPLATE/config.yml", "scripts/build_press_kit.py"):
-            urls = [u.rstrip(check_docs.TRAILING) for u in check_docs.WEBSITE_PAGE.findall(read(rel))]
+            # The SPDX copyright header names the plain website on purpose (#222); it is a comment, not a link
+            text = "\n".join(line for line in read(rel).splitlines() if not line.startswith("# SPDX-"))
+            urls = [u.rstrip(check_docs.TRAILING) for u in check_docs.WEBSITE_PAGE.findall(text)]
             self.assertTrue(urls, rel)
             self.assertEqual([u for u in urls if not check_docs.has_campaign_tags(u)], [], rel)
 

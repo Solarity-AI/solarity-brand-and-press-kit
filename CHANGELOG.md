@@ -6,6 +6,7 @@ Notable changes to Solarity AI's public resources.
 
 ### Added
 
+- Solarity AI™ attribution: a "by Solarity AI" logo line at the top of the README and a copyright and trademark footer at the bottom, `TRADEMARKS.md`, `CITATION.cff`, SPDX copyright headers on the scripts and tests, the author in `package.json` and the AGENTS.md header, and a generated GitHub social preview, `docs/assets/social-preview.png` (#222)
 - The latest release carries 2 stable downloads, `solarity-ai-logo-pack.zip` and `solarity-ai-press-kit.zip`; the README links the logo pack and shows the logo variants, and CONTRIBUTING attaches both on each release; `.github/release.yml` groups generated release notes; the Docs check also runs weekly (#210)
 
 ### Changed

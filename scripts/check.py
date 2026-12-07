@@ -1,3 +1,5 @@
+# SPDX-FileCopyrightText: 2026 Solarity AI LLC <https://solarityai.com>
+# SPDX-License-Identifier: LicenseRef-Solarity-AI-Proprietary
 """Run every check that CI runs: Markdown lint, links, file names, sizes, READMEs, and the script tests.
 
 Run from the repository root: python scripts/check.py

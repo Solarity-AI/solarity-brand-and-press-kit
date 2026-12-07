@@ -1,3 +1,5 @@
+# SPDX-FileCopyrightText: 2026 Solarity AI LLC <https://solarityai.com>
+# SPDX-License-Identifier: LicenseRef-Solarity-AI-Proprietary
 """Build the brand and press kit ZIP attached to each GitHub release.
 
 Run from the repository root: python scripts/build_press_kit.py <version>

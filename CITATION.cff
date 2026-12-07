@@ -1,0 +1,9 @@
+cff-version: 1.2.0
+message: "If you reference these materials, please cite them as below."
+title: "Solarity Brand and Press Kit"
+type: dataset
+authors:
+  - name: "Solarity AI LLC"
+    website: "https://solarityai.com"
+repository-code: "https://github.com/Solarity-AI/solarity-brand-and-press-kit"
+url: "https://solarityai.com"
