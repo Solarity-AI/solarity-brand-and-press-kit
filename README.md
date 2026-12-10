@@ -49,7 +49,7 @@ Logo variants, from left: the sun mark on a transparent background, and the sun 
 | [careers/](careers/) | Open roles and how to apply |
 | [demos/](demos/) | Where to see the products: store listings, screens, and SaaS sites |
 | [legal-public/](legal-public/) | Privacy policy, website data, accessibility, and terms |
-| [docs/standards/](docs/standards/) | Internal standards for pitch decks and one-pagers |
+| [docs/standards/](docs/standards/) | Internal standards for pitch decks, one-pagers and the license and branding of every public repository |
 | [scripts/](scripts/) | Checks, image generation, and release tooling. See [CONTRIBUTING.md](CONTRIBUTING.md) |
 | [tests/](tests/) | Tests for the scripts and for the brand rules that are easy to regress |
 
