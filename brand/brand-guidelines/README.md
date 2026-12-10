@@ -35,7 +35,9 @@ These rules come from the [solarityai.com press kit](https://solarityai.com/pres
 ## Visual style
 
 - Logo, banners, and profile pictures: the sun mark on the navy glow.
-- Website: a dark, warm background (`#0F0D0B`), cream text, and gold accents. See the [colors page](../colors/).
+- Pages and products: the blue palette. Navy backgrounds, cerulean buttons, sky-blue links, light blue text, and 1 warm gold for highlights. See the [colors page](../colors/).
+- solarityai.com still uses the warm palette (`#0F0D0B`, cream, gold) until it moves to blue.
+- Never pink or magenta.
 - Newsreader for headlines and Manrope for text. See the [typography page](../typography/).
 - Calm and direct. Short headlines, plain sentences, no hype.
 

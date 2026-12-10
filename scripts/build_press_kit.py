@@ -40,7 +40,7 @@ Using the name and images
 - Describe products with the facts on solarityai.com. Ask before stating numbers, users, or results.
 
 Logo background: navy glow, #1F225C (center) to #0D1120 (edges).
-Website colors: Night #0F0D0B, Cream #F5F1E8, Stone #C9C0B2, Gold #E9B56A. Fonts: Newsreader (headings), Manrope (body).
+Colors: Deep navy #0D1120, Navy #1F225C, Cerulean #0077B6, Sky #90E0EF, Cloud #F3F7FC, Sunlight #FFD166 (blue palette); solarityai.com still uses Night #0F0D0B, Cream #F5F1E8, Stone #C9C0B2, Gold #E9B56A until it moves. Fonts: Newsreader (headings), Manrope (body).
 License: see https://github.com/Solarity-AI/solarity-brand-and-press-kit/blob/main/LICENSE.md
 Contact: ata.turhan@solarityai.com
 """
