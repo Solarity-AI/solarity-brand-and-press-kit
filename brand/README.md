@@ -21,4 +21,4 @@ Full rules are in the [brand guidelines](brand-guidelines/).
 
 ---
 
-[← All public resources](../) · Questions? [ata.turhan@solarityai.com](mailto:ata.turhan@solarityai.com)
+[← All public resources](../) · Questions? [hello@solarityai.com](mailto:hello@solarityai.com)

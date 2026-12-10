@@ -9,4 +9,4 @@ Guidance for the people who make Solarity AI materials, rather than materials to
 
 ---
 
-[← All public resources](../) · Questions? [ata.turhan@solarityai.com](mailto:ata.turhan@solarityai.com)
+[← All public resources](../) · Questions? [hello@solarityai.com](mailto:hello@solarityai.com)

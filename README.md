@@ -9,7 +9,7 @@
 
 Official, approved public materials from **Solarity AI LLC**, for press, partners, investors, and candidates. Inside: brand assets, the press kit, company and product one-pagers, careers information, and links to our public policies.
 
-**Start here:** [Download the press kit ZIP](https://solarityai.com/assets/press/solarity-ai-press-kit.zip) (the 13 press images) · [Brand and press kit](https://github.com/Solarity-AI/solarity-brand-and-press-kit/releases/latest) (every asset here, as a release ZIP) · [Brand assets](brand/) · [Investors and partners](pitch-decks/) · [Careers](careers/) · [Contact the founder](mailto:ata.turhan@solarityai.com)
+**Start here:** [Download the press kit ZIP](https://solarityai.com/assets/press/solarity-ai-press-kit.zip) (the 13 press images) · [Brand and press kit](https://github.com/Solarity-AI/solarity-brand-and-press-kit/releases/latest) (every asset here, as a release ZIP) · [Brand assets](brand/) · [Investors and partners](pitch-decks/) · [Careers](careers/) · [Contact the founder](mailto:hello@solarityai.com)
 
 > Solarity AI builds AI self-improvement apps and the tools that let its small team ship them fast.
 
@@ -69,7 +69,7 @@ Logo variants, from left: the sun mark on a transparent background, and the sun 
 
 | Topic | Where |
 | --- | --- |
-| Investors, partners, press, programs | [ata.turhan@solarityai.com](mailto:ata.turhan@solarityai.com) · [book a conversation](https://solarityai.com/contact/?utm_source=github&utm_medium=public-resources&utm_campaign=readme) |
+| Investors, partners, press, programs | [hello@solarityai.com](mailto:hello@solarityai.com) · [book a conversation](https://solarityai.com/contact/?utm_source=github&utm_medium=public-resources&utm_campaign=readme) |
 | Careers | [careers@solarityai.com](mailto:careers@solarityai.com) · [solarityai.com/careers](https://solarityai.com/careers/?utm_source=github&utm_medium=public-resources&utm_campaign=readme) |
 | Security issues | See [SECURITY.md](SECURITY.md) |
 

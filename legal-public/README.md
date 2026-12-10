@@ -9,8 +9,8 @@ Solarity AI's policies are published on [solarityai.com](https://solarityai.com/
 | [Accessibility](compliance/#accessibility) | [solarityai.com/accessibility](https://solarityai.com/accessibility/?utm_source=github&utm_medium=public-resources&utm_campaign=legal-public) | WCAG 2.2 AA commitment and known limitations |
 | [Terms of service](terms-of-service/) | Per product | Store and product terms |
 
-**Legal entity:** Solarity AI LLC, Dallas, Texas, United States · [ata.turhan@solarityai.com](mailto:ata.turhan@solarityai.com)
+**Legal entity:** Solarity AI LLC, Dallas, Texas, United States · [hello@solarityai.com](mailto:hello@solarityai.com)
 
 ---
 
-[← All public resources](../) · Questions? [ata.turhan@solarityai.com](mailto:ata.turhan@solarityai.com)
+[← All public resources](../) · Questions? [hello@solarityai.com](mailto:hello@solarityai.com)

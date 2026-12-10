@@ -17,8 +17,8 @@ You can try all 4 apps today. Of the SaaS products, Management Max has a free pl
 | [Management Max](https://managementmax.solarityai.com/) | Free plan for 1 app and 2 seats |
 | [Marketing Max](https://marketingmax.solarityai.com/) | Request access on its site |
 
-For a guided demo, email [ata.turhan@solarityai.com](mailto:ata.turhan@solarityai.com).
+For a guided demo, email [hello@solarityai.com](mailto:hello@solarityai.com).
 
 ---
 
-[← All public resources](../../) · Questions? [ata.turhan@solarityai.com](mailto:ata.turhan@solarityai.com)
+[← All public resources](../../) · Questions? [hello@solarityai.com](mailto:hello@solarityai.com)

@@ -11,10 +11,10 @@
 - **Who else handles it:** FormSubmit forwards careers applications to our inbox, after a Google reCAPTCHA check that sees your IP address and browser details. Google runs the booking page and forms, Cloudflare hosts the website, and our email provider stores the messages you send. We share personal information with anyone else only when the law requires it.
 - **Apps and SaaS:** each app has its own privacy policy, linked from its App Store and Google Play listing. Each SaaS product has its own policy on its site.
 
-To see, correct, or delete your information, email [ata.turhan@solarityai.com](mailto:ata.turhan@solarityai.com).
+To see, correct, or delete your information, email [hello@solarityai.com](mailto:hello@solarityai.com).
 
 *This summary is for convenience only. If it differs from the policy on solarityai.com, the policy on the website applies.*
 
 ---
 
-[← All public resources](../../) · Questions? [ata.turhan@solarityai.com](mailto:ata.turhan@solarityai.com)
+[← All public resources](../../) · Questions? [hello@solarityai.com](mailto:hello@solarityai.com)

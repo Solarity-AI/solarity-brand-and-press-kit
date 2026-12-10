@@ -10,7 +10,7 @@ solarityai.com is designed and tested to meet the **Web Content Accessibility Gu
 - Reduced motion support: with that setting on, every animation stops
 - Support for Windows high contrast and increased-contrast settings
 
-Full statement and known limitations: [solarityai.com/accessibility](https://solarityai.com/accessibility/?utm_source=github&utm_medium=public-resources&utm_campaign=legal-public-compliance). To report a problem, email [ata.turhan@solarityai.com](mailto:ata.turhan@solarityai.com).
+Full statement and known limitations: [solarityai.com/accessibility](https://solarityai.com/accessibility/?utm_source=github&utm_medium=public-resources&utm_campaign=legal-public-compliance). To report a problem, email [hello@solarityai.com](mailto:hello@solarityai.com).
 
 ## Website data
 
@@ -28,4 +28,4 @@ See the [privacy policy summary](../privacy-policy/).
 
 ---
 
-[← All public resources](../../) · Questions? [ata.turhan@solarityai.com](mailto:ata.turhan@solarityai.com)
+[← All public resources](../../) · Questions? [hello@solarityai.com](mailto:hello@solarityai.com)

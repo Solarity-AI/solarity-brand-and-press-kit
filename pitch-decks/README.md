@@ -4,7 +4,7 @@ The current investor overview is published at **[solarityai.com/investors-partne
 
 ## Request the deck
 
-The pitch deck is shared on request. Email [ata.turhan@solarityai.com](mailto:ata.turhan@solarityai.com) with a short introduction, or [book a conversation](https://solarityai.com/contact/?utm_source=github&utm_medium=public-resources&utm_campaign=pitch-decks) with the founder.
+The pitch deck is shared on request. Email [hello@solarityai.com](mailto:hello@solarityai.com) with a short introduction, or [book a conversation](https://solarityai.com/contact/?utm_source=github&utm_medium=public-resources&utm_campaign=pitch-decks) with the founder.
 
 | You are | Start here |
 | --- | --- |
@@ -21,4 +21,4 @@ Building a deck? Follow the [pitch deck standards](../docs/standards/pitch-decks
 
 ---
 
-[← All public resources](../) · Questions? [ata.turhan@solarityai.com](mailto:ata.turhan@solarityai.com)
+[← All public resources](../) · Questions? [hello@solarityai.com](mailto:hello@solarityai.com)

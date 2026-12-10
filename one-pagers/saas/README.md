@@ -37,8 +37,8 @@ Finds the Reels that performed, writes the caption and the on-screen line in the
 
 ## Next step
 
-To discuss a SaaS product for your team or portfolio, email [ata.turhan@solarityai.com](mailto:ata.turhan@solarityai.com) or see [solarityai.com/platform](https://solarityai.com/platform/?utm_source=github&utm_medium=public-resources&utm_campaign=one-pagers-saas).
+To discuss a SaaS product for your team or portfolio, email [hello@solarityai.com](mailto:hello@solarityai.com) or see [solarityai.com/platform](https://solarityai.com/platform/?utm_source=github&utm_medium=public-resources&utm_campaign=one-pagers-saas).
 
 ---
 
-[← All public resources](../../) · Questions? [ata.turhan@solarityai.com](mailto:ata.turhan@solarityai.com)
+[← All public resources](../../) · Questions? [hello@solarityai.com](mailto:hello@solarityai.com)

@@ -11,4 +11,4 @@ Both follow the [brand guidelines](../../brand/brand-guidelines/) and treat [sol
 
 ---
 
-[← All public resources](../../) · Questions? [ata.turhan@solarityai.com](mailto:ata.turhan@solarityai.com)
+[← All public resources](../../) · Questions? [hello@solarityai.com](mailto:hello@solarityai.com)

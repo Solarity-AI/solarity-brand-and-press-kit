@@ -11,6 +11,7 @@ Notable changes to Solarity AI's public resources.
 
 ### Changed
 
+- Every page, the press kit text and the tests now give hello@solarityai.com as the contact address
 - The palette is now blue: navy, the logo's own blue, leads, with cerulean, sky and light blues and 1 warm gold, Sunlight, for highlights; the colors page shows each color's contrast on Deep navy, the banners, social preview and type specimen use it, and tests guard the contrast and ban pink and magenta. The warm website palette stays documented until solarityai.com moves.
 
 - The agent guide is `AGENTS.md` (was `CLAUDE.md`, now the 1 line `@AGENTS.md`) and names the verify command; `.claude/settings.json` allows the checks and denies merging past checks, releases and destructive commands; the Docs check runs only on ready pull requests and manual runs, on a GitHub-hosted runner (#208)

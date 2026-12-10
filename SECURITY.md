@@ -5,7 +5,7 @@
 If you find a security issue, report it privately. That covers this repository, solarityai.com, the Solarity AI apps (Looks Max, IQ Max, Sleep Max, Fitness Max, listed as Only Fitness), and the SaaS products (Engineering Max, Management Max, Marketing Max).
 
 - **Preferred:** [report it privately on GitHub](https://github.com/Solarity-AI/solarity-brand-and-press-kit/security/advisories/new)
-- **Email:** [ata.turhan@solarityai.com](mailto:ata.turhan@solarityai.com) with the subject `Security report`
+- **Email:** [hello@solarityai.com](mailto:hello@solarityai.com) with the subject `Security report`
 
 Please include:
 

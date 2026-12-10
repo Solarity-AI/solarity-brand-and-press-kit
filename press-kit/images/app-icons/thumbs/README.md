@@ -13,4 +13,4 @@ For print, articles, or listings, use the full-size icons in [`app-icons/`](../)
 
 ---
 
-[← All public resources](../../../../) · Questions? [ata.turhan@solarityai.com](mailto:ata.turhan@solarityai.com)
+[← All public resources](../../../../) · Questions? [hello@solarityai.com](mailto:hello@solarityai.com)
