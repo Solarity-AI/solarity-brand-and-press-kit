@@ -138,6 +138,45 @@ class SourceOfTruthTest(unittest.TestCase):
         self.assertIn("IP address and browser type", summary)
 
 
+def _luminance(hexv):
+    def lin(c):
+        c /= 255
+        return c / 12.92 if c <= 0.03928 else ((c + 0.055) / 1.055) ** 2.4
+    r, g, b = (lin(int(hexv[i:i + 2], 16)) for i in (0, 2, 4))
+    return 0.2126 * r + 0.7152 * g + 0.0722 * b
+
+
+def _contrast(a, b):
+    x, y = sorted((_luminance(a), _luminance(b)), reverse=True)
+    return (x + 0.05) / (y + 0.05)
+
+
+class BluePaletteTest(unittest.TestCase):
+    # Owner, 2026-12-09: the palette is blue, navy leads, 1 warm gold; never pink or magenta
+    def rows(self):
+        text = read("brand/colors/README.md")
+        return re.findall(r"\| ([A-Z][a-z]+(?: [a-z]+)?) \| `#([0-9A-F]{6})`<br>[^|]*\| ([^|]*) \| ([0-9.]+):1 \|", text)
+
+    def test_documented_contrast_on_deep_navy_is_the_real_ratio(self):
+        rows = self.rows()
+        self.assertGreaterEqual(len(rows), 9, "the blue tables should list a contrast for each color")
+        for name, hexv, _use, ratio in rows:
+            self.assertAlmostEqual(_contrast(hexv, "0D1120"), float(ratio), delta=0.01, msg=name)
+
+    def test_text_colors_reach_4_5_to_1_and_fills_3_to_1(self):
+        for name, hexv, use, ratio in self.rows():
+            floor = 3.0 if "button" in use.lower() else 4.5
+            self.assertGreaterEqual(float(ratio), floor, name)
+
+    def test_no_pink_or_magenta_in_the_palette(self):
+        import colorsys
+        sys.path.insert(0, os.path.join(ROOT, "scripts"))
+        import generate_assets
+        for name, hexv in generate_assets.SWATCHES.items():
+            h, l, s = colorsys.rgb_to_hls(*(int(hexv[i:i + 2], 16) / 255 for i in (0, 2, 4)))
+            self.assertFalse(290 <= h * 360 <= 345 and s > 0.3, f"{name} #{hexv} is pink or magenta")
+
+
 try:
     from PIL import Image
 except ImportError:

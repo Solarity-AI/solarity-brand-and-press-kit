@@ -21,8 +21,8 @@ Official public materials for Solarity AI LLC: brand assets, press kit, founder 
 - Ata Turhan's title is **Founder**. Never write "CEO" or "Founder & CEO" (founder's request, 2026-10-26).
 - Write **Solarity AI** (two words). Write "Fitness Max (listed as Only Fitness)" inline.
 - Counts use digits ("4 apps", "3 SaaS products"), as on the website.
-- The website palette (Night `#0F0D0B`, Cream, Stone, Gold) and the fonts (Newsreader, Manrope) are documented in `brand/colors/` and `brand/typography/`.
-- The tests in `tests/` guard the navy background, the title, both names, the swatch colors and their website names, thumbnails, the width and height of every image, plain links in tables, and the privacy summary's visit data, so `python scripts/check.py` fails when one of these regresses.
+- **The palette is blue (owner, 2026-12-09):** navy, the logo's own blue, leads (Deep navy `#0D1120`, Navy `#1F225C`, Midnight, Navy line), with Cerulean `#0077B6` for buttons, Sky `#90E0EF` for links and focus, light blues for text, and 1 warm gold, Sunlight `#FFD166`, for highlights only. The warm website palette (Night `#0F0D0B`, Cream, Stone, Gold) stays documented until solarityai.com moves to blue. Never pink or magenta. Fonts (Newsreader, Manrope): `brand/typography/`.
+- The tests in `tests/` guard the navy background, the title, both names, the swatch colors and their website names, the blue palette's contrast and hues, thumbnails, the width and height of every image, plain links in tables, and the privacy summary's visit data, so `python scripts/check.py` fails when one of these regresses.
 
 ## Conventions
 

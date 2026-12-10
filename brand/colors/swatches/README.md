@@ -6,6 +6,18 @@ For the hex and RGB values and where each color is used, see the [colors page](.
 
 | File | Color |
 | --- | --- |
+| `midnight.png` | Midnight `#161B3D` |
+| `navy-line.png` | Navy line `#2A2F6B` |
+| `cloud.png` | Cloud `#F3F7FC` |
+| `mist.png` | Mist `#C3D3E6` |
+| `haze.png` | Haze `#94A8C4` |
+| `cerulean.png` | Cerulean `#0077B6` |
+| `deep-cerulean.png` | Deep cerulean `#00669A` |
+| `sky.png` | Sky `#90E0EF` |
+| `azure.png` | Azure `#48CAE4` |
+| `ice.png` | Ice `#BAE6FD` |
+| `periwinkle.png` | Periwinkle `#A3B8F0` |
+| `sunlight.png` | Sunlight `#FFD166` |
 | `night.png` | Night `#0F0D0B` |
 | `cream.png` | Cream `#F5F1E8` |
 | `stone.png` | Stone `#C9C0B2` |

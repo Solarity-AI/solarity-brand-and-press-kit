@@ -30,8 +30,12 @@ FONTS = {
 }
 FONT_DIR = os.path.join(".cache", "fonts")
 
-# Website palette (brand/colors); the swatches and every drawing color come from this one table
+# The palette (brand/colors): the blue palette first, then the warm website palette; the swatches and every drawing
+# color come from this one table
 SWATCHES = {
+    "midnight": "161B3D", "navy-line": "2A2F6B", "cloud": "F3F7FC", "mist": "C3D3E6", "haze": "94A8C4",
+    "cerulean": "0077B6", "deep-cerulean": "00669A", "sky": "90E0EF", "azure": "48CAE4", "ice": "BAE6FD",
+    "periwinkle": "A3B8F0", "sunlight": "FFD166",
     "night": "0F0D0B", "cream": "F5F1E8", "stone": "C9C0B2", "gold": "E9B56A", "light-gold": "FFCF7A",
     "sand": "D6BF9A", "taupe": "A99F91", "bronze": "9C7446", "umber": "2A231C", "raised": "221C16", "ink": "1A140E",
     "ember": "D9782F",
@@ -44,6 +48,8 @@ def rgb(hexv):
 
 
 NIGHT, CREAM, STONE, GOLD, TAUPE, UMBER = (rgb(SWATCHES[n]) for n in ("night", "cream", "stone", "gold", "taupe", "umber"))
+DEEP_NAVY, NAVY_LINE, CLOUD, MIST, HAZE, SKY, SUNLIGHT = (rgb(SWATCHES[n]) for n in (
+    "navy-deep", "navy-line", "cloud", "mist", "haze", "sky", "sunlight"))
 
 # Logo navy: radial profile sampled from the original Solarity logo (centre → edge)
 NAVY_STOPS = [(0.00, (0x1F, 0x22, 0x5C)), (0.14, (0x1D, 0x20, 0x58)), (0.29, (0x19, 0x19, 0x4E)),
@@ -138,9 +144,9 @@ def banner(mark, W, H):
     img.alpha_composite(mm, (int(W * 0.24) - mm.width // 2, H // 2 - mm.height // 2))
     d = ImageDraw.Draw(img)
     x = int(W * 0.44)
-    d.text((x, int(H * 0.27)), "Solarity AI", font=font("Newsreader.ttf", int(H * 0.19), 500), fill=CREAM)
-    d.text((x, int(H * 0.53)), "Building for human potential.", font=font("Manrope.ttf", int(H * 0.058), 500), fill=STONE)
-    d.text((x, int(H * 0.68)), "SOLARITYAI.COM", font=font("Manrope.ttf", int(H * 0.042), 600), fill=GOLD)
+    d.text((x, int(H * 0.27)), "Solarity AI", font=font("Newsreader.ttf", int(H * 0.19), 500), fill=CLOUD)
+    d.text((x, int(H * 0.53)), "Building for human potential.", font=font("Manrope.ttf", int(H * 0.058), 500), fill=MIST)
+    d.text((x, int(H * 0.68)), "SOLARITYAI.COM", font=font("Manrope.ttf", int(H * 0.042), 600), fill=SUNLIGHT)
     save(img.convert("RGB"), f"brand/banner/solarity-ai-banner-{W}x{H}.png")
 
 
@@ -152,27 +158,27 @@ def social_preview(mark, W=1280, H=640):
     img.alpha_composite(mm, (int(W * 0.22) - mm.width // 2, H // 2 - mm.height // 2))
     d = ImageDraw.Draw(img)
     x = int(W * 0.42)
-    d.text((x, int(H * 0.30)), "Solarity Brand", font=font("Newsreader.ttf", int(H * 0.13), 500), fill=CREAM)
-    d.text((x, int(H * 0.45)), "and Press Kit", font=font("Newsreader.ttf", int(H * 0.13), 500), fill=CREAM)
-    d.text((x, int(H * 0.66)), "by Solarity AI", font=font("Manrope.ttf", int(H * 0.058), 600), fill=GOLD)
+    d.text((x, int(H * 0.30)), "Solarity Brand", font=font("Newsreader.ttf", int(H * 0.13), 500), fill=CLOUD)
+    d.text((x, int(H * 0.45)), "and Press Kit", font=font("Newsreader.ttf", int(H * 0.13), 500), fill=CLOUD)
+    d.text((x, int(H * 0.66)), "by Solarity AI", font=font("Manrope.ttf", int(H * 0.058), 600), fill=SUNLIGHT)
     save(img.convert("RGB"), "docs/assets/social-preview.png")
 
 
 def specimen():
     W, H = 1280, 600
-    im = Image.new("RGB", (W, H), NIGHT)
+    im = Image.new("RGB", (W, H), DEEP_NAVY)
     d = ImageDraw.Draw(im)
-    d.text((64, 52), "NEWSREADER  ·  DISPLAY AND HEADINGS", font=font("Manrope.ttf", 20, 700), fill=GOLD)
-    d.text((64, 92), "Building for human potential.", font=font("Newsreader.ttf", 76, 500), fill=CREAM)
-    d.text((64, 196), "Aa Bb Cc  0123456789", font=font("Newsreader.ttf", 44, 400), fill=STONE)
-    d.line((64, 282, W - 64, 282), fill=UMBER, width=2)
-    d.text((64, 318), "MANROPE  ·  BODY, INTERFACE, AND LABELS", font=font("Manrope.ttf", 20, 700), fill=GOLD)
-    d.text((64, 358), "Solarity AI builds AI self-improvement apps and the tools", font=font("Manrope.ttf", 34, 500), fill=CREAM)
-    d.text((64, 404), "that let its small team ship them fast.", font=font("Manrope.ttf", 34, 500), fill=CREAM)
+    d.text((64, 52), "NEWSREADER  ·  DISPLAY AND HEADINGS", font=font("Manrope.ttf", 20, 700), fill=SKY)
+    d.text((64, 92), "Building for human potential.", font=font("Newsreader.ttf", 76, 500), fill=CLOUD)
+    d.text((64, 196), "Aa Bb Cc  0123456789", font=font("Newsreader.ttf", 44, 400), fill=MIST)
+    d.line((64, 282, W - 64, 282), fill=NAVY_LINE, width=2)
+    d.text((64, 318), "MANROPE  ·  BODY, INTERFACE, AND LABELS", font=font("Manrope.ttf", 20, 700), fill=SKY)
+    d.text((64, 358), "Solarity AI builds AI self-improvement apps and the tools", font=font("Manrope.ttf", 34, 500), fill=CLOUD)
+    d.text((64, 404), "that let its small team ship them fast.", font=font("Manrope.ttf", 34, 500), fill=CLOUD)
     x = 64
     for wt, lab in ((400, "Regular 400"), (500, "Medium 500"), (600, "SemiBold 600"), (700, "Bold 700")):
-        d.text((x, 478), "Aa", font=font("Manrope.ttf", 34, wt), fill=STONE)
-        d.text((x, 526), lab, font=font("Manrope.ttf", 18, 500), fill=TAUPE)
+        d.text((x, 478), "Aa", font=font("Manrope.ttf", 34, wt), fill=MIST)
+        d.text((x, 526), lab, font=font("Manrope.ttf", 18, 500), fill=HAZE)
         x += 280
     save(im, "brand/typography/solarity-ai-type-specimen.png")
 
