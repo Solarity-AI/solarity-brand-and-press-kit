@@ -21,7 +21,7 @@
 | **Mobile apps** | 4 on the App Store and Google Play, launched in 12 weeks from June 23, 2026 |
 | **SaaS products** | Engineering Max (early access), Management Max (early access), Marketing Max (early access) |
 | **Website** | [solarityai.com](https://solarityai.com/?utm_source=github&utm_medium=public-resources&utm_campaign=press-kit-company-bio) |
-| **Press contact** | [ata.turhan@solarityai.com](mailto:ata.turhan@solarityai.com) |
+| **Press contact** | [hello@solarityai.com](mailto:hello@solarityai.com) |
 
 ## Shipping record
 
@@ -49,4 +49,4 @@ Source: [solarityai.com/press](https://solarityai.com/press/?utm_source=github&u
 
 ---
 
-[← All public resources](../../) · Questions? [ata.turhan@solarityai.com](mailto:ata.turhan@solarityai.com)
+[← All public resources](../../) · Questions? [hello@solarityai.com](mailto:hello@solarityai.com)

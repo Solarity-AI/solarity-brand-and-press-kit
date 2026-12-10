@@ -175,7 +175,7 @@ class CheckDocsTest(unittest.TestCase):
                 self.assertIn(f"{url} needs utm_source", check_docs(d).stdout, text)
         with tempfile.TemporaryDirectory() as d:
             write(d, "brand/README.md", GOOD_README + f"See https://solarityai.com/press/?{TAGS}. Write to "
-                  "ata.turhan@solarityai.com. Not ours: https://solarityai.com.au and https://solarityai.community\n")
+                  "hello@solarityai.com. Not ours: https://solarityai.com.au and https://solarityai.community\n")
             self.assert_passes(d)
 
     def test_website_links_need_every_attribution_tag_by_its_exact_name(self):

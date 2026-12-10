@@ -14,4 +14,4 @@ Writing a new one-pager? Follow the [one-pager standards](../docs/standards/one-
 
 ---
 
-[← All public resources](../) · Questions? [ata.turhan@solarityai.com](mailto:ata.turhan@solarityai.com)
+[← All public resources](../) · Questions? [hello@solarityai.com](mailto:hello@solarityai.com)

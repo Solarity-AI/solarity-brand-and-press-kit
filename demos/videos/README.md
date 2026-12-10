@@ -12,4 +12,4 @@ The App Store and Google Play listings also show each app in use. See [Get the a
 
 ---
 
-[← All public resources](../../) · Questions? [ata.turhan@solarityai.com](mailto:ata.turhan@solarityai.com)
+[← All public resources](../../) · Questions? [hello@solarityai.com](mailto:hello@solarityai.com)

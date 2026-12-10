@@ -22,8 +22,8 @@ The smaller files are scaled-down copies of the master. They are not redrawn or 
 - Use the mark as supplied. Don't recolor, stretch, rotate, outline, or redraw it.
 - Leave clear space around it equal to at least a quarter of its width.
 - Its background is the navy glow (`#1F225C` to `#0D1120`), taken from the original Solarity logo. Use the navy versions wherever the mark needs a background.
-- No vector (SVG) or single-color version has been published yet. For one, email [ata.turhan@solarityai.com](mailto:ata.turhan@solarityai.com).
+- No vector (SVG) or single-color version has been published yet. For one, email [hello@solarityai.com](mailto:hello@solarityai.com).
 
 ---
 
-[← All public resources](../../) · Questions? [ata.turhan@solarityai.com](mailto:ata.turhan@solarityai.com)
+[← All public resources](../../) · Questions? [hello@solarityai.com](mailto:hello@solarityai.com)

@@ -4,7 +4,7 @@ Approved descriptions, company facts, and images for articles, program pages, an
 
 **Download:** the [press kit ZIP](https://solarityai.com/assets/press/solarity-ai-press-kit.zip) has the 13 press images (3.1 MB). The [brand and press kit](https://github.com/Solarity-AI/solarity-brand-and-press-kit/releases/latest) adds logo exports, banners, colors, and type.
 
-**Press contact:** [ata.turhan@solarityai.com](mailto:ata.turhan@solarityai.com)
+**Press contact:** [hello@solarityai.com](mailto:hello@solarityai.com)
 
 | Folder | Contents |
 | --- | --- |
@@ -32,4 +32,4 @@ Approved descriptions, company facts, and images for articles, program pages, an
 
 ---
 
-[← All public resources](../) · Questions? [ata.turhan@solarityai.com](mailto:ata.turhan@solarityai.com)
+[← All public resources](../) · Questions? [hello@solarityai.com](mailto:hello@solarityai.com)

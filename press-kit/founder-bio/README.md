@@ -50,8 +50,8 @@ Performance, consciousness, entrepreneurship, and the future of AI. Ata Turhan i
 
 | Topic | Where |
 | --- | --- |
-| About Ata: media, podcasts, speaking, and personal messages | [the.ata.turhan@solarityai.com](mailto:the.ata.turhan@solarityai.com) · [ataturhan.com/contact](https://ataturhan.com/contact) · [schedule a meeting](https://calendar.app.google/WRPnwfHAyckeVMLj8) |
-| About Solarity AI: investor, partnership, and press inquiries | [ata.turhan@solarityai.com](mailto:ata.turhan@solarityai.com) · [solarityai.com/contact](https://solarityai.com/contact/?utm_source=github&utm_medium=public-resources&utm_campaign=press-kit-founder-bio) |
+| About Ata: media, podcasts, speaking, and personal messages | [hello@solarityai.com](mailto:hello@solarityai.com) · [ataturhan.com/contact](https://ataturhan.com/contact) · [schedule a meeting](https://calendar.app.google/WRPnwfHAyckeVMLj8) |
+| About Solarity AI: investor, partnership, and press inquiries | [hello@solarityai.com](mailto:hello@solarityai.com) · [solarityai.com/contact](https://solarityai.com/contact/?utm_source=github&utm_medium=public-resources&utm_campaign=press-kit-founder-bio) |
 
 ## Profiles
 
@@ -69,4 +69,4 @@ Source: [ataturhan.com](https://ataturhan.com/), including its [journey](https:/
 
 ---
 
-[← All public resources](../../) · Questions? [ata.turhan@solarityai.com](mailto:ata.turhan@solarityai.com)
+[← All public resources](../../) · Questions? [hello@solarityai.com](mailto:hello@solarityai.com)

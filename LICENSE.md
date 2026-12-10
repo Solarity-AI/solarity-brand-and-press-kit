@@ -27,4 +27,4 @@ The materials are provided "as is", without warranty of any kind.
 
 ## Contact
 
-For permissions and questions, email [ata.turhan@solarityai.com](mailto:ata.turhan@solarityai.com).
+For permissions and questions, email [hello@solarityai.com](mailto:hello@solarityai.com).

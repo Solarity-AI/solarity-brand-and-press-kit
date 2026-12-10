@@ -25,7 +25,7 @@ This code applies in this repository's issues, pull requests, and discussions. I
 
 ## Enforcement
 
-Report concerns to [ata.turhan@solarityai.com](mailto:ata.turhan@solarityai.com). All reports are reviewed promptly and handled confidentially.
+Report concerns to [hello@solarityai.com](mailto:hello@solarityai.com). All reports are reviewed promptly and handled confidentially.
 
 Maintainers may remove comments, commits, or other contributions that break this code. They may also warn, temporarily ban, or permanently ban anyone involved, depending on how serious the behavior is.
 

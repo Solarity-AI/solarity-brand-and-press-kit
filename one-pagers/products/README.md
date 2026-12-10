@@ -27,8 +27,8 @@ Source: [ataturhan.com/solarity-ai](https://ataturhan.com/solarity-ai).
 
 **Business model:** subscriptions and in-app purchases. Current plans, prices, and terms are on each store listing. Each app's privacy policy is linked from its store listing.
 
-**Partnerships:** to discuss distribution or a collaboration around one of the apps, email [ata.turhan@solarityai.com](mailto:ata.turhan@solarityai.com).
+**Partnerships:** to discuss distribution or a collaboration around one of the apps, email [hello@solarityai.com](mailto:hello@solarityai.com).
 
 ---
 
-[← All public resources](../../) · Questions? [ata.turhan@solarityai.com](mailto:ata.turhan@solarityai.com)
+[← All public resources](../../) · Questions? [hello@solarityai.com](mailto:hello@solarityai.com)

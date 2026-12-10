@@ -13,4 +13,4 @@ Small previews for embedding in pages are in [`thumbs/`](thumbs/). Previews of a
 
 ---
 
-[← All public resources](../../../) · Questions? [ata.turhan@solarityai.com](mailto:ata.turhan@solarityai.com)
+[← All public resources](../../../) · Questions? [hello@solarityai.com](mailto:hello@solarityai.com)

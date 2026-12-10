@@ -30,7 +30,7 @@ These rules come from the [solarityai.com press kit](https://solarityai.com/pres
 
 - Use the approved descriptions in the [press kit](../../press-kit/).
 - Describe products only with the facts on [solarityai.com](https://solarityai.com/?utm_source=github&utm_medium=public-resources&utm_campaign=brand-brand-guidelines).
-- **Ask before stating numbers, users, or results** that aren't on the website. Email [ata.turhan@solarityai.com](mailto:ata.turhan@solarityai.com).
+- **Ask before stating numbers, users, or results** that aren't on the website. Email [hello@solarityai.com](mailto:hello@solarityai.com).
 
 ## Visual style
 
@@ -43,4 +43,4 @@ These rules come from the [solarityai.com press kit](https://solarityai.com/pres
 
 ---
 
-[← All public resources](../../) · Questions? [ata.turhan@solarityai.com](mailto:ata.turhan@solarityai.com)
+[← All public resources](../../) · Questions? [hello@solarityai.com](mailto:hello@solarityai.com)
