@@ -27,6 +27,9 @@ HEADING = re.compile(r"^ {0,3}#{1,6}[ \t]+(.+?)[ \t]*#*[ \t]*$"
 # A code block fenced with 3 or more ` or ~, up to the same fence or the end of the file
 FENCE = re.compile(r"^ {0,3}(`{3,}|~{3,}).*?(?:^ {0,3}\1[`~]*[ \t\r]*$|\Z)", re.MULTILINE | re.DOTALL)
 CODE_SPAN = re.compile(r"(`+)(?!`).+?(?<!`)\1(?!`)")  # GitHub shows code as text, so links in it aren't links
+COMMENT = re.compile(r"<!--.*?(?:-->|\Z)", re.DOTALL)  # GitHub shows nothing of an HTML comment
+# A link-like scheme (tel:, sms:, ftp:, data:, mailto:): not a file; 2+ letters, so C:/ stays a path
+SCHEME = re.compile(r"[A-Za-z][A-Za-z0-9+.-]+:")
 # GitHub wraps every image that isn't already inside a link or <picture> in a link to the image file
 EMPTY_ALT_IMG = re.compile(r"<img\b[^>]*\balt=(?:\"\"|'')[^>]*>|(?<!\[)!\[\]\(")
 WRAPPER = re.compile(r"<picture\b.*?</picture>|<a\b[^>]*>.*?</a>|\[!\[[^\]]*\]\([^)]*\)\]\([^)]*\)", re.DOTALL)
@@ -61,9 +64,17 @@ def slug(heading):
     return re.sub(r"[^\w\- ]", "", text.lower()).replace(" ", "-")
 
 
+def rendered(text, spans=True):
+    """The text GitHub renders as Markdown: fenced code, code spans (unless spans=False) and HTML comments removed.
+    Every check that reads links, images or headings reads this, so text a reader never sees is never checked."""
+    text = FENCE.sub("", text)
+    return COMMENT.sub("", CODE_SPAN.sub("", text) if spans else text)
+
+
 def anchors(text):
     found, seen = set(), {}
-    for atx, setext in HEADING.findall(FENCE.sub("", text)):
+    text = rendered(text, spans=False)  # a heading keeps its code, which is part of its anchor
+    for atx, setext in HEADING.findall(text):
         base = slug(atx or setext)
         n = seen.get(base, 0)
         seen[base] = n + 1
@@ -72,10 +83,10 @@ def anchors(text):
 
 
 def local_links(rel, text):
-    """(url, repo path it points at) for each local link in a Markdown file. Code is skipped: GitHub shows it as text."""
-    for match in LINK.finditer(CODE_SPAN.sub("", FENCE.sub("", text))):
+    """(url, repo path it points at) for each local link in a Markdown file, skipping what GitHub never renders."""
+    for match in LINK.finditer(rendered(text)):
         url = match.group(1) or match.group(2) or match.group(3)
-        if url.startswith(("http://", "https://", "//", "mailto:")):  # //host is another site on the page's protocol
+        if url.startswith("//") or SCHEME.match(url):  # //host is another site on the page's protocol
             continue
         path = unquote(url.partition("#")[0].split("?")[0])
         if not path:
@@ -183,11 +194,12 @@ def check_markdown(rel, text):
     name, errors = os.path.basename(rel), []
     if name == "README.md" and len(text.strip()) < 40:
         errors.append(f"{rel}: README is empty or too short; say what's in the folder and how to use it")
-    wrappers = [m.span() for m in WRAPPER.finditer(text)]
-    if any(not any(a <= m.start() < b for a, b in wrappers) for m in EMPTY_ALT_IMG.finditer(text)):
+    shown = rendered(text)  # wrappers and images are found in the same text, so their positions agree
+    wrappers = [m.span() for m in WRAPPER.finditer(shown)]
+    if any(not any(a <= m.start() < b for a, b in wrappers) for m in EMPTY_ALT_IMG.finditer(shown)):
         errors.append(f"{rel}: an image with empty alt text becomes a link with no name on GitHub; wrap it in <picture>")
     if name == "README.md":
-        for url in WEBSITE_PAGE.findall(text):
+        for url in WEBSITE_PAGE.findall(shown):
             url = url.rstrip(TRAILING)
             if not has_campaign_tags(url):
                 errors.append(f"{rel}: {url} needs utm_source=github&utm_medium=public-resources&utm_campaign=<page>")
