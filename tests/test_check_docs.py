@@ -273,6 +273,40 @@ class CheckDocsTest(unittest.TestCase):
             write(d, "brand/README.md", GOOD_README + "`code` and then [text](other-file.md)\n")
             self.assertIn("broken link to other-file.md", check_docs(d).stdout)
 
+    def test_TC_333_text_github_does_not_render_is_not_checked(self):
+        # TC-333 (QA-01): fenced code, code spans and HTML comments show nothing a reader can follow, but the campaign-tag
+        # and empty-alt checks read them (#135 fixed links only), and links inside a comment were reported broken
+        hidden = ("```text\nhttps://solarityai.com/press/\n<img src=\"logo.png\" alt=\"\">\n```\n\n"
+                  "Example: `https://solarityai.com/about/` and `<img src=\"logo.png\" alt=\"\">`.\n\n"
+                  "<!-- Old: [Gone](gone.md), https://solarityai.com/old/, <img src=\"logo.png\" alt=\"\"> -->\n\n"
+                  "<!--\nTo do: [Later](later.md)\n## Draft\n-->\n")
+        with tempfile.TemporaryDirectory() as d:
+            write(d, "brand/logo.png")
+            write(d, "brand/README.md", GOOD_README + "logo.png\n\n" + hidden)
+            self.assert_passes(d)
+            # the same text outside code and comments is still checked, after a comment as well
+            write(d, "brand/README.md", GOOD_README + "logo.png\n\n" + hidden + "\n[Gone](gone.md) "
+                  "https://solarityai.com/press/ <img src=\"logo.png\" width=\"24\" height=\"24\" alt=\"\">\n")
+            r = check_docs(d)
+            self.assertIn("broken link to gone.md", r.stdout)
+            self.assertIn("https://solarityai.com/press/ needs utm_source", r.stdout)
+            self.assertIn("wrap it in <picture>", r.stdout)
+            self.assertNotIn("later.md", r.stdout)
+            self.assertNotIn("/about/", r.stdout)
+            # a heading inside a comment isn't rendered, so it has no anchor
+            write(d, "brand/README.md", GOOD_README + "logo.png\n\n" + hidden + "\n[Draft](#draft)\n")
+            self.assertIn("#draft", check_docs(d).stdout)
+
+    def test_TC_334_links_with_another_scheme_are_not_files(self):
+        # TC-334 (QA-02): only http, https and mailto were skipped, so tel:, sms:, ftp: and data: links were "broken"
+        with tempfile.TemporaryDirectory() as d:
+            write(d, "brand/README.md", GOOD_README + "[Call](tel:+15550100) [Text](sms:+15550100) "
+                  "[Files](ftp://example.com/kit.zip) [Dot](data:image/gif;base64,R0lGOD) [Mail](MAILTO:a@example.com)\n")
+            self.assert_passes(d)
+            # a drive letter is a path, not a scheme
+            write(d, "brand/README.md", GOOD_README + "[Local](C:/kit.zip)\n")
+            self.assertIn("broken link to C:/kit.zip", check_docs(d).stdout)
+
     def test_tilde_and_longer_fences_are_code_too(self):
         # #165: only ``` fences were skipped
         with tempfile.TemporaryDirectory() as d:
