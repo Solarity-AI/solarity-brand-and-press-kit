@@ -7,6 +7,10 @@
 
 # Solarity Brand and Press Kit
 
+<!-- solarity-loc:start -->
+![~1,300 lines of code](.github/badges/lines-of-code.svg)
+<!-- solarity-loc:end -->
+
 Official, approved public materials from **Solarity AI LLC**, for press, partners, investors, and candidates. Inside: brand assets, the press kit, company and product one-pagers, careers information, and links to our public policies.
 
 **Start here:** [Download the press kit ZIP](https://solarityai.com/assets/press/solarity-ai-press-kit.zip) (the 13 press images) · [Brand and press kit](https://github.com/Solarity-AI/solarity-brand-and-press-kit/releases/latest) (every asset here, as a release ZIP) · [Brand assets](brand/) · [Investors and partners](pitch-decks/) · [Careers](careers/) · [Contact the founder](mailto:hello@solarityai.com)

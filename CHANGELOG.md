@@ -12,6 +12,8 @@ Notable changes to Solarity AI's public resources.
 
 ### Changed
 
+- The README code size badge shows ~1,300 lines of code.
+
 - Every page, the press kit text and the tests now give [hello@solarityai.com](mailto:hello@solarityai.com) as the contact address
 - The palette is now blue: navy, the logo's own blue, leads, with cerulean, sky and light blues and 1 warm gold, Sunlight, for highlights; the colors page shows each color's contrast on Deep navy, the banners, social preview and type specimen use it, and tests guard the contrast and ban pink and magenta. The warm website palette stays documented until solarityai.com moves.
 
