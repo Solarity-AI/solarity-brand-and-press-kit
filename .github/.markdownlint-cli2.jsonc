@@ -1,0 +1,4 @@
+{
+  // Keep the shared pull request template's Markdown tables byte-for-byte identical.
+  "config": { "MD060": false }
+}
