@@ -1,24 +1,50 @@
-## What changed
+Fixes #<n>
 
-<!-- One or two sentences. Link the issue if there is one. -->
+<!-- Use Refs instead of Fixes for partial delivery. Delete unused sections and instructions. -->
 
-## How verified
+## What changes for the user
 
-<!-- The command you ran and its result (paste the summary line). -->
+<1–2 plain sentences: what someone sees or can do now that they could not before>
 
-```sh
-command: python scripts/check.py
-result:
-```
+<!-- For bug fixes and bug reports only. Keep this table under What changes for the user. -->
 
-Fixes #
+| Question | Answer |
+|---|---|
+| What | <what broke> |
+| How | <how it happened> |
+| Why | <root cause> |
+| Where | <affected feature or location> |
+| When | <first seen and change that introduced it> |
+| Who | <responsible process or system> |
 
-## Approval checklist
+## See it
 
-- [ ] The material is **approved for public use** and contains nothing confidential, under NDA, or still in draft
-- [ ] Every fact (descriptions, dates, team, products, prices, contacts) **matches [solarityai.com](https://solarityai.com/)**
-- [ ] It includes no numbers, users, or results that aren't published on the website
-- [ ] File names are lowercase kebab-case with no spaces
-- [ ] Images shown on a page are under about 500 KB, every file is under 1 MB, and larger masters go to a Release
-- [ ] The folder `README.md` lists any new files
-- [ ] `CHANGELOG.md` is updated
+| Before | After |
+|---|---|
+| <screenshot or output> | <screenshot or output> |
+
+<For changes without a screen, replace the table with 1 line saying why nothing visible changes>
+
+## Risk
+
+**<low | medium | high>**: <1 reason> · Size: +<n> −<n> lines in <n> files
+
+| If it breaks you will see | Undo |
+|---|---|
+| <the symptom to watch for> | <revert this PR, or the exact step> |
+
+## Proof
+
+| Check | Result |
+|---|---|
+| <smallest test that covers the change> | ✅ <count> passed |
+| <test that failed before and passes now> | ✅ |
+| Live check after deploy | ⏳ <what will be checked, then post the result in a comment> |
+
+## Also in this PR
+
+- <each bundled small fix, 1 line; delete this part if none>
+
+## Not in this PR
+
+- <what was left out on purpose and where it is tracked; delete this part if none>
