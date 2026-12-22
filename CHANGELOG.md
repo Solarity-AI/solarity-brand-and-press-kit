@@ -6,12 +6,14 @@ Notable changes to Solarity AI's public resources.
 
 ### Added
 
+- [What is proven](docs/what-is-proven.md): each claim of the README with its proof, and a list of what is not proven yet; the README links the live press page on its 1st line and builds the kit with 1 command, which the Docs check now runs too
 - [Public repositories standard](docs/standards/public-repos.md): the 1 license (Solarity AI Use License), trademark notice, README logo line, license section and footer, package metadata, citation and source headers that every public Solarity-AI repository carries
 - Solarity AI™ attribution: a "by Solarity AI" logo line at the top of the README and a copyright and trademark footer at the bottom, `TRADEMARKS.md`, `CITATION.cff`, SPDX copyright headers on the scripts and tests, the author in `package.json` and the AGENTS.md header, and a generated GitHub social preview, `docs/assets/social-preview.png` (#222)
 - The latest release carries 2 stable downloads, `solarity-ai-logo-pack.zip` and `solarity-ai-press-kit.zip`; the README links the logo pack and shows the logo variants, and CONTRIBUTING attaches both on each release; `.github/release.yml` groups generated release notes; the Docs check also runs weekly (#210)
 
 ### Changed
 
+- The team size is now 6 people, the number on the website's team page (was 7)
 - The README code size badge shows ~1,300 lines of code.
 
 - Every page, the press kit text and the tests now give [hello@solarityai.com](mailto:hello@solarityai.com) as the contact address
