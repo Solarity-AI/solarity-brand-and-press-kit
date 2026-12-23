@@ -7,17 +7,19 @@
 
 # Solarity Brand and Press Kit
 
+**Live demo:** <https://solarityai.com/press/?utm_source=github&utm_medium=public-resources&utm_campaign=readme>
+
 <!-- solarity-loc:start -->
 ![~1,300 lines of code](.github/badges/lines-of-code.svg)
 <!-- solarity-loc:end -->
 
 Official, approved public materials from **Solarity AI LLC**, for press, partners, investors, and candidates. Inside: brand assets, the press kit, company and product one-pagers, careers information, and links to our public policies.
 
-**Start here:** [Download the press kit ZIP](https://solarityai.com/assets/press/solarity-ai-press-kit.zip) (the 13 press images) · [Brand and press kit](https://github.com/Solarity-AI/solarity-brand-and-press-kit/releases/latest) (every asset here, as a release ZIP) · [Brand assets](brand/) · [Investors and partners](pitch-decks/) · [Careers](careers/) · [Contact the founder](mailto:hello@solarityai.com)
+**Start here:** [Download the press kit ZIP](https://solarityai.com/assets/press/solarity-ai-press-kit.zip) (the 13 press images) · [Brand and press kit](https://github.com/Solarity-AI/solarity-brand-and-press-kit/releases/latest) (51 files, as a release ZIP) · [Brand assets](brand/) · [Investors and partners](pitch-decks/) · [Careers](careers/) · [What is proven](docs/what-is-proven.md) · [Contact the founder](mailto:hello@solarityai.com)
 
 > Solarity AI builds AI self-improvement apps and the tools that let its small team ship them fast.
 
-Everything here mirrors **[solarityai.com](https://solarityai.com/?utm_source=github&utm_medium=public-resources&utm_campaign=readme)**, the source of truth. If this repository and the website ever disagree, the website wins. Please [open an issue](https://github.com/Solarity-AI/solarity-brand-and-press-kit/issues/new/choose) so we can fix it.
+This repository follows **[solarityai.com](https://solarityai.com/?utm_source=github&utm_medium=public-resources&utm_campaign=readme)**, the source of truth. If this repository and the website ever disagree, the website wins. Please [open an issue](https://github.com/Solarity-AI/solarity-brand-and-press-kit/issues/new/choose) so we can fix it.
 
 ## Quick downloads
 
@@ -42,6 +44,14 @@ Logo variants, from left: the sun mark on a transparent background, and the sun 
   <img src="brand/logos/solarity-sun-mark-on-navy-192.png" alt="The Solarity AI sun mark on its navy background" width="96" height="96">
 </p>
 
+## Build the kit with 1 command
+
+```sh
+python3 scripts/build_press_kit.py 2026.12
+```
+
+It needs Python 3 and nothing else (on Windows, write `py` in place of `python3`). A fresh clone gets the brand and press kit ZIP with its 51 files and its SHA-256 checksum in `dist/`.
+
 ## What's inside
 
 | Folder | Contents |
@@ -65,7 +75,7 @@ Logo variants, from left: the sun mark on a transparent background, and the sun 
 | --- | --- |
 | **Company** | Solarity AI LLC, Dallas, Texas, United States |
 | **Founder** | [Ata Turhan](press-kit/founder-bio/) · [ataturhan.com](https://ataturhan.com/) |
-| **Team** | 7 people, founder-led |
+| **Team** | 6 people on the [team page](https://solarityai.com/company/?utm_source=github&utm_medium=public-resources&utm_campaign=readme), founder-led |
 | **Mobile apps** | Looks Max, IQ Max, Sleep Max, Fitness Max (listed as Only Fitness), all on the App Store and Google Play. 4 apps in 12 weeks, from June 23, 2026 |
 | **SaaS products** | Engineering Max, Management Max, Marketing Max (all in early access) |
 

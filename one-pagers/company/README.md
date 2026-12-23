@@ -30,7 +30,7 @@
 | --- | --- |
 | Company | Solarity AI LLC, Dallas, Texas |
 | Founder | [Ata Turhan](../../press-kit/founder-bio/) |
-| Team | 7 people, founder-led |
+| Team | 6 people on the [team page](https://solarityai.com/company/?utm_source=github&utm_medium=public-resources&utm_campaign=one-pagers-company), founder-led |
 | Planned | Mobile versions of the 3 SaaS products, and a commercial version of Marketing Max for other teams |
 
 ## Next step
